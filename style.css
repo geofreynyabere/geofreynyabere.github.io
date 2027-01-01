@@ -49,7 +49,10 @@ sub{line-height:0}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:960px;margin-top:24px}
 .steps p{margin:.4rem 0 .8rem}
 .steps ul{margin:0;padding-left:1.1rem;font-size:.95rem}
-.hero .focus{margin-top:8px}
+.hero{row-gap:0}
+.hero .name{grid-column:1/-1}
+.hero .name+div>.lead{margin-top:0}
+.hero .focus{margin-top:6px}
 .hero div>h2{margin:26px 0 12px;font-size:1.8rem;color:var(--blue)}
 @media(max-width:960px){.intro{grid-template-columns:1fr}}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -80,14 +83,15 @@ h1,h2,h3,h4,p,li,dd{overflow-wrap:break-word}
 @media(max-width:960px){
 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .project:first-child{grid-column:1/-1}
-.hero{grid-template-columns:1.35fr 1fr;gap:28px;padding:52px 0}
+.hero{grid-template-columns:1.35fr 1fr;gap:0 28px;padding:52px 0}
 .focus{padding:24px}
 .row{grid-template-columns:150px 1fr}}
 @media(max-width:700px){
 .brand{display:none}
 header{padding-block:6px}
 header,main,footer{padding-inline:20px}
-.hero{grid-template-columns:1fr;gap:28px;padding:44px 0}
+.hero{grid-template-columns:1fr;gap:0 28px;padding:44px 0}
+.hero .focus{margin-top:28px}
 .grid{grid-template-columns:1fr}
 .pubs li,.row{grid-template-columns:1fr;gap:2px}
 .section{padding:38px 0}
